@@ -1,0 +1,234 @@
+/* ======================================
+   GAME 2 – SINONIMI & ANTONIMI (Refactor)
+====================================== */
+
+.sin-panel {
+  width: 560px;
+  max-width: 100%;
+  padding: 32px 28px;
+  border-radius: 28px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(60, 30, 120, 0.55),
+    rgba(10, 20, 40, 0.65)
+  );
+  backdrop-filter: blur(22px);
+
+  box-shadow:
+    0 0 45px rgba(150, 90, 255, 0.4),
+    inset 0 0 28px rgba(255,255,255,0.06);
+
+  color: #eaf1ff;
+}
+
+/* ===== QUESTION ===== */
+
+.sin-question {
+  padding: 18px 20px;
+  margin-bottom: 20px;
+  border-radius: 18px;
+
+  background: rgba(0,0,0,0.35);
+  box-shadow: inset 0 0 10px rgba(255,255,255,0.05);
+
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  color: #eaf1ff;
+}
+
+/* ===== INPUT ===== */
+
+.sin-input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+
+  border-radius: 14px;
+  border: none;
+  outline: none;
+
+  background: rgba(10,15,30,0.9);
+  color: #fff;
+  font-size: 16px;
+
+  box-shadow: inset 0 0 10px rgba(255,255,255,0.05);
+}
+
+/* ===== FEEDBACK ===== */
+
+.sin-feedback {
+  min-height: 22px;
+  margin-bottom: 14px;
+  text-align: center;
+  font-weight: 600;
+  color: #8fd3ff;
+}
+
+/* ===== HUD (TIMER + STAR) ===== */
+
+.game-hud span {
+  margin-left: 14px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #dfefff;
+  text-shadow: 0 0 10px rgba(143, 211, 255, 0.6);
+}
+
+
+/* ===== BUTTONS ===== */
+
+.sin-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+
+
+.neon-btn {
+  min-width: 90px;
+  padding: 12px 16px;
+
+  border-radius: 16px;
+  border: none;
+  cursor: pointer;
+
+  color: #fff;
+  font-weight: 600;
+
+  background: rgba(10,15,30,0.8);
+  box-shadow:
+    0 0 12px rgba(255, 94, 223, 0.6),
+    inset 0 0 8px rgba(255,255,255,0.06);
+
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.neon-btn:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    0 0 18px rgba(255, 94, 223, 0.9),
+    inset 0 0 10px rgba(255,255,255,0.08);
+}
+
+.neon-btn.secondary {
+  opacity: 0.85;
+}
+
+
+/* ===============================
+   END GAME – UNIVERSAL
+=============================== */
+
+.end-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.end-card {
+  width: 420px;
+  max-width: 90%;
+  padding: 32px;
+  border-radius: 26px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(40, 25, 90, 0.75),
+    rgba(10, 20, 40, 0.8)
+  );
+
+  backdrop-filter: blur(22px);
+  box-shadow:
+    0 0 50px rgba(160, 120, 255, 0.45),
+    inset 0 0 28px rgba(255,255,255,0.06);
+
+  text-align: center;
+  color: #eef2ff;
+}
+
+.end-title {
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  margin-bottom: 14px;
+
+  background: linear-gradient(90deg, #ff7ae6, #7aa9ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.end-reason {
+  font-size: 14px;
+  opacity: 0.9;
+  margin-bottom: 18px;
+}
+
+.end-stats {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+
+  font-size: 14px;
+}
+
+.end-stats div {
+  background: rgba(0,0,0,0.35);
+  padding: 10px 14px;
+  border-radius: 14px;
+  flex: 1;
+}
+
+.end-stats strong {
+  display: block;
+  font-size: 18px;
+  margin-top: 4px;
+}
+
+.end-next {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* ✅ SINONIMI – POTVRDI / DALJE kao MATEMATIKA */
+
+.game-footer {
+  display: flex;
+  gap: 12px;
+}
+
+.game-footer .neon-btn {
+  flex: 1;         /* ✅ RASTEŽE DUGMAD */
+  width: 100%;     /* ✅ FORSIRA ŠIRINU */
+}
+
+.answer-box {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 14px;
+
+  background: rgba(0, 0, 0, 0.35);
+  box-shadow:
+    inset 0 0 10px rgba(255,255,255,0.05),
+    0 0 14px rgba(255,94,223,0.35);
+
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  animation: reveal 0.3s ease;
+}
+
+/* ✅ varijante */
+
+.answer-box.correct {
+  color: #6cffbf;
+}
+
+.answer-box.wrong {
+  color: #ff7a7a;
+}
+

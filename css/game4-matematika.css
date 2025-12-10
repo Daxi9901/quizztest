@@ -1,0 +1,172 @@
+/* ===============================
+   MATEMATIKA – GAME 4 (ASOC STYLE)
+=============================== */
+
+/* koristi ISTI wrapper */
+.matematika-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* ISTI GLASS PANEL KAO ASOC */
+.matematika-panel {
+  width: 560px;
+  max-width: 100%;
+  padding: 32px 28px;
+  border-radius: 28px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(60, 30, 120, 0.55),
+    rgba(10, 20, 40, 0.65)
+  );
+
+  backdrop-filter: blur(22px);
+
+  box-shadow:
+    0 0 45px rgba(150, 90, 255, 0.45),
+    inset 0 0 28px rgba(255,255,255,0.06);
+
+  color: #eaf1ff;
+}
+
+/* ===============================
+   HEADER (IDENTIČAN ASOCIJAMA)
+=============================== */
+
+.matematika-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 26px;
+}
+
+.game-title {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 3px;
+
+  background: linear-gradient(90deg, #ff5edf, #3fe0ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* HUD – BEZ KAPSULA */
+.matematika-hud {
+  display: flex;
+  gap: 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #dfefff;
+}
+
+.matematika-hud span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-shadow: 0 0 10px rgba(143,211,255,0.6);
+}
+
+/* ===============================
+   ZADATAK (KARTICA KAO ASOC FIELD)
+=============================== */
+
+.matematika-task {
+  position: relative;
+  padding: 22px 20px;
+  margin-bottom: 20px;
+  border-radius: 18px;
+
+  background: rgba(0,0,0,0.35);
+
+  box-shadow:
+    0 0 18px rgba(255,94,223,0.5),
+    inset 0 0 10px rgba(255,255,255,0.05);
+
+  text-align: center;
+}
+
+.matematika-task strong {
+  font-size: 20px;
+  color: #9fd4ff;
+}
+
+/* ===============================
+   INPUT
+=============================== */
+
+.matematika-input {
+  width: 100%;
+  margin-top: 14px;
+  padding: 14px 16px;
+
+  border-radius: 14px;
+  border: none;
+  outline: none;
+
+  background: rgba(10,15,30,0.9);
+  color: #fff;
+  text-align: center;
+
+  box-shadow: inset 0 0 10px rgba(255,255,255,0.05);
+}
+
+/* ===============================
+   BUTTONS – IDENTIČNI ASOC
+=============================== */
+
+.matematika-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.matematika-btn {
+  flex: 1;
+  padding: 13px;
+  border-radius: 16px;
+  border: none;
+  cursor: pointer;
+
+  color: #fff;
+  font-weight: 600;
+
+  background: rgba(10,15,30,0.85);
+
+  box-shadow:
+    0 0 12px rgba(255,94,223,0.6),
+    inset 0 0 8px rgba(255,255,255,0.06);
+
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.matematika-btn:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    0 0 18px rgba(255,94,223,0.9),
+    inset 0 0 10px rgba(255,255,255,0.08);
+}
+
+/* ===============================
+   FEEDBACK / TOTAL
+=============================== */
+
+.matematika-feedback {
+  margin-top: 14px;
+  min-height: 1.4em;
+  text-align: center;
+  font-weight: 600;
+}
+
+.matematika-total {
+  margin-top: 18px;
+  padding: 10px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.05);
+  text-align: center;
+  font-size: 14px;
+}

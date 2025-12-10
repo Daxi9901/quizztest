@@ -1,0 +1,155 @@
+/* ===============================
+   GLOBAL RESET
+=============================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+}
+
+
+/* ===============================
+   BACKGROUND
+=============================== */
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 20% 20%, #2a105f 0%, transparent 55%),
+    radial-gradient(circle at 80% 80%, #004b7c 0%, transparent 55%),
+    #05060f;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+
+/* ===============================
+   SCREEN WRAPPER (CENTAR)
+=============================== */
+#screen {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;      /* ⬅ PANEL JE UPRAVO ZBOG OVOGA U SREDINI */
+  padding: 24px;
+}
+
+
+/* ===============================
+   HOME PANEL (GAME CARD)
+=============================== */
+.home-panel {
+  width: min(90vw, 520px);
+  min-height: 480px;
+
+  padding: 48px 40px;
+  border-radius: 36px;
+
+  background: rgba(15, 10, 35, 0.4);
+  backdrop-filter: blur(24px);
+
+  box-shadow:
+    0 0 60px rgba(160, 90, 255, 0.35),
+    inset 0 0 30px rgba(255,255,255,0.06);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 24px;
+}
+
+
+/* ===============================
+   TITLE (MENI, IGRE)
+=============================== */
+.home-title,
+.game-title {
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  text-align: center;
+  margin-bottom: 20px;
+
+  background: linear-gradient(90deg, #ff65df, #56d8ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+/* ===============================
+   BUTTON LIST (MENI)
+=============================== */
+.home-buttons {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.home-buttons button {
+  width: 100%;
+  height: 64px;
+  border-radius: 20px;
+
+  background: rgba(0, 0, 0, 0.3);
+  border: 2px solid rgba(120, 180, 255, 0.4);
+  color: #fff;
+
+  font-size: 18px;
+  font-weight: 600;
+
+  box-shadow:
+    0 0 18px rgba(140, 90, 255, 0.25),
+    inset 0 0 10px rgba(255,255,255,0.05);
+
+  transition: 0.25s ease;
+}
+
+.home-buttons button:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 0 28px rgba(140, 90, 255, 0.55),
+    inset 0 0 14px rgba(255,255,255,0.06);
+}
+
+
+/* ===============================
+   HUD (TIMER & SCORE)
+=============================== */
+.game-hud {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+
+/* ===============================
+   MOBILE RESPONSIVE
+=============================== */
+@media (max-width: 480px) {
+  #screen {
+    align-items: center;   /* ⬅ OBAVEZNO */
+  }
+
+  .home-panel {
+    width: 92vw;
+    min-height: 560px;
+    border-radius: 28px;
+    padding: 28px 20px;
+  }
+}
+
+
+  .home-title,
+  .game-title {
+    font-size: 32px;
+    margin-bottom: 28px;
+  }
+
+  .home-buttons button {
+    height: 68px;
+    font-size: 20px;
+  }

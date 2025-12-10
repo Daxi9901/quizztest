@@ -1,0 +1,67 @@
+[
+  { "lang": "engleski", "word": "forest", "meaning": "šuma" },
+  { "lang": "engleski", "word": "knowledge", "meaning": "znanje" },
+  { "lang": "engleski", "word": "challenge", "meaning": "izazov" },
+  { "lang": "engleski", "word": "friendship", "meaning": "prijateljstvo" },
+  { "lang": "engleski", "word": "speed", "meaning": "brzina" },
+
+  { "lang": "nemački", "word": "Wald", "meaning": "šuma" },
+  { "lang": "nemački", "word": "Freundschaft", "meaning": "prijateljstvo" },
+  { "lang": "nemački", "word": "Geschwindigkeit", "meaning": "brzina" },
+  { "lang": "nemački", "word": "Licht", "meaning": "svetlost" },
+  { "lang": "nemački", "word": "Zeit", "meaning": "vreme" },
+
+  { "lang": "francuski", "word": "soleil", "meaning": "sunce" },
+  { "lang": "francuski", "word": "lumière", "meaning": "svetlost" },
+  { "lang": "francuski", "word": "espoir", "meaning": "nada" },
+  { "lang": "francuski", "word": "amitié", "meaning": "prijateljstvo" },
+  { "lang": "francuski", "word": "vitesse", "meaning": "brzina" },
+
+  { "lang": "španski", "word": "bosque", "meaning": "šuma" },
+  { "lang": "španski", "word": "desafío", "meaning": "izazov" },
+  { "lang": "španski", "word": "recuerdo", "meaning": "sećanje" },
+  { "lang": "španski", "word": "amigo", "meaning": "prijatelj" },
+  { "lang": "španski", "word": "rápido", "meaning": "brz" },
+
+  { "lang": "italijanski", "word": "fiore", "meaning": "cvet" },
+  { "lang": "italijanski", "word": "strada", "meaning": "ulica" },
+  { "lang": "italijanski", "word": "sogno", "meaning": "san" },
+  { "lang": "italijanski", "word": "tempo", "meaning": "vreme" },
+  { "lang": "italijanski", "word": "amico", "meaning": "prijatelj" },
+
+  { "lang": "portugalski", "word": "amizade", "meaning": "prijateljstvo" },
+  { "lang": "portugalski", "word": "chuva", "meaning": "kiša" },
+  { "lang": "portugalski", "word": "tempo", "meaning": "vreme" },
+  { "lang": "portugalski", "word": "floresta", "meaning": "šuma" },
+  { "lang": "portugalski", "word": "luz", "meaning": "svetlost" },
+
+  { "lang": "turski", "word": "umut", "meaning": "nada" },
+  { "lang": "turski", "word": "orman", "meaning": "šuma" },
+  { "lang": "turski", "word": "yol", "meaning": "put" },
+  { "lang": "turski", "word": "arkadaş", "meaning": "prijatelj" },
+  { "lang": "turski", "word": "hız", "meaning": "brzina" },
+
+  { "lang": "ruski", "word": "druzhba", "meaning": "prijateljstvo" },
+  { "lang": "ruski", "word": "skorost", "meaning": "brzina" },
+  { "lang": "ruski", "word": "zhizn", "meaning": "život" },
+  { "lang": "ruski", "word": "les", "meaning": "šuma" },
+  { "lang": "ruski", "word": "svet", "meaning": "svet" },
+
+  { "lang": "švedski", "word": "skog", "meaning": "šuma" },
+  { "lang": "švedski", "word": "hopp", "meaning": "nada" },
+  { "lang": "švedski", "word": "vänskap", "meaning": "prijateljstvo" },
+  { "lang": "švedski", "word": "liv", "meaning": "život" },
+  { "lang": "švedski", "word": "ljus", "meaning": "svetlost" },
+
+  { "lang": "japanski", "word": "yume", "meaning": "san" },
+  { "lang": "japanski", "word": "mizu", "meaning": "voda" },
+  { "lang": "japanski", "word": "takumi", "meaning": "majstor" },
+  { "lang": "japanski", "word": "tomodachi", "meaning": "prijatelj" },
+  { "lang": "japanski", "word": "hayai", "meaning": "brz" },
+
+  { "lang": "grčki", "word": "phos", "meaning": "svetlost" },
+  { "lang": "grčki", "word": "zoi", "meaning": "život" },
+  { "lang": "grčki", "word": "filia", "meaning": "prijateljstvo" },
+  { "lang": "grčki", "word": "dasos", "meaning": "šuma" },
+  { "lang": "grčki", "word": "elpis", "meaning": "nada" }
+]

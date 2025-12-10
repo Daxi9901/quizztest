@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Arena</title>
+
+
+
+
+
+  <!-- STYLES -->
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/game.css">
+<link rel="stylesheet" href="css/game-sinonimi.css">
+<link rel="stylesheet" href="css/game-jezici.css">
+<link rel="stylesheet" href="css/game4-matematika.css">
+<link rel="stylesheet" href="css/game5-opste.css">
+<link rel="stylesheet" href="css/game6-nabrajanje.css">
+<link rel="stylesheet" href="css/game7-kreativna.css">
+
+
+
+</head>
+
+<body>
+
+  <!-- OVDE SE SVE RENDERUJE IZ JS-a -->
+  <div id="screen"></div>
+  <div id="endGameOverlay" class="endgame-overlay hidden">
+  <div id="endGameContent" class="endgame-modal"></div>
+</div>
+
+
+  <!-- CORE -->
+<script src="js/ui/engine.js"></script>
+<script src="js/ui/router.js"></script>
+
+
+  <!-- UI -->
+  <script src="js/ui/screens.js"></script>
+  <script src="js/ui/home.js"></script>
+
+  <!-- GAMES -->
+  <script src="js/games/game1-asoc.js"></script>
+  <script src="js/games/game2-sinonimi.js"></script>
+  <script src="js/games/game3-jezici.js"></script>
+  <script src="js/games/game4-math.js"></script>
+  <script src="js/games/game5-quiz.js"></script>
+  <script src="js/games/game6-nabrajanje.js"></script>
+  <script src="js/games/game7.js"></script>
+
+  <!-- START APP -->
+  <script>
+    HomeScreen.show();
+  </script>
+
+</body>
+</html>

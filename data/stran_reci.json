@@ -1,0 +1,45 @@
+[
+  { "lang": "engleski", "word": "forest", "meaning": "šuma", "context": "Dense green wild area" },
+  { "lang": "engleski", "word": "knowledge", "meaning": "znanje", "context": "Power gained through learning" },
+  { "lang": "engleski", "word": "challenge", "meaning": "izazov", "context": "Something difficult to achieve" },
+
+  { "lang": "nemački", "word": "Wald", "meaning": "šuma", "context": "Großer Ort mit Bäumen" },
+  { "lang": "nemački", "word": "Freundschaft", "meaning": "prijateljstvo", "context": "Bindung zwischen zwei Menschen" },
+  { "lang": "nemački", "word": "Geschwindigkeit", "meaning": "brzina", "context": "Wie schnell etwas ist" },
+
+  { "lang": "francuski", "word": "soleil", "meaning": "sunce", "context": "Brille lumière du ciel" },
+  { "lang": "francuski", "word": "lumière", "meaning": "svetlost", "context": "Énergie qui éclaire tout" },
+  { "lang": "francuski", "word": "espoir", "meaning": "nada", "context": "Sentiment positif d'avenir" },
+
+  { "lang": "španski", "word": "bosque", "meaning": "šuma", "context": "Lugar con muchos árboles" },
+  { "lang": "španski", "word": "desafío", "meaning": "izazov", "context": "Algo difícil de lograr" },
+  { "lang": "španski", "word": "recuerdo", "meaning": "sećanje", "context": "Imagen guardada en mente" },
+
+  { "lang": "italijanski", "word": "fiore", "meaning": "cvet", "context": "Piccola parte colorata" },
+  { "lang": "italijanski", "word": "strada", "meaning": "ulica", "context": "Percorso per camminare" },
+  { "lang": "italijanski", "word": "sogno", "meaning": "san", "context": "Immagine nella mente dormendo" },
+
+  { "lang": "portugalski", "word": "amizade", "meaning": "prijateljstvo", "context": "Laço entre duas pessoas" },
+  { "lang": "portugalski", "word": "chuva", "meaning": "kiša", "context": "Água que cai do céu" },
+  { "lang": "portugalski", "word": "tempo", "meaning": "vreme", "context": "Medida de duração" },
+
+  { "lang": "turski", "word": "umut", "meaning": "nada", "context": "İçten gelen iyi his" },
+  { "lang": "turski", "word": "orman", "meaning": "šuma", "context": "Ağaçlarla dolu yer" },
+  { "lang": "turski", "word": "yol", "meaning": "put", "context": "Gidilen uzun alan" },
+
+  { "lang": "ruski", "word": "druzhba", "meaning": "prijateljstvo", "context": "Связь между людьми" },
+  { "lang": "ruski", "word": "skorost", "meaning": "brzina", "context": "Как быстро движется" },
+  { "lang": "ruski", "word": "zhizn", "meaning": "život", "context": "Состояние быть живым" },
+
+  { "lang": "švedski", "word": "skog", "meaning": "šuma", "context": "Stort område med träd" },
+  { "lang": "švedski", "word": "hopp", "meaning": "nada", "context": "Känsla av möjlig framtid" },
+  { "lang": "švedski", "word": "vänskap", "meaning": "prijateljstvo", "context": "Nära relation mellan två" },
+
+  { "lang": "japanski", "word": "yume", "meaning": "san", "context": "Nemuri no naka no koto" },
+  { "lang": "japanski", "word": "mizu", "meaning": "voda", "context": "Kirei na shinsen liquid" },
+  { "lang": "japanski", "word": "takumi", "meaning": "majstor", "context": "Takumi wa skilled artisan" },
+
+  { "lang": "grčki", "word": "phos", "meaning": "svetlost", "context": "Φωτεινή ενέργεια γύρω" },
+  { "lang": "grčki", "word": "zoi", "meaning": "život", "context": "Κατάσταση ύπαρξης" },
+  { "lang": "grčki", "word": "filia", "meaning": "prijateljstvo", "context": "Δέσιμο μεταξύ ανθρώπων" }
+]

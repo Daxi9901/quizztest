@@ -1,0 +1,179 @@
+/* ==================================================
+   GAME 6 – NABRAJANJE (ASOCIJACIJE STYLE)
+================================================== */
+
+/* PANEL */
+.nab-panel {
+  width: 560px;
+  padding: 32px 28px;
+  border-radius: 28px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(60, 30, 120, 0.55),
+    rgba(10, 20, 40, 0.65)
+  );
+
+  backdrop-filter: blur(22px);
+  box-shadow:
+    0 0 45px rgba(150, 90, 255, 0.45),
+    inset 0 0 28px rgba(255,255,255,0.06);
+
+  color: #eaf1ff;
+}
+
+/* TITLE */
+.nab-title {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 8px;
+
+  background: linear-gradient(90deg, #ff5edf, #3fe0ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* HUD – BEZ KUTIJA */
+.nab-hud {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 26px;
+}
+
+.nab-hud span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  font-size: 14px;
+  font-weight: 600;
+  color: #dfefff;
+  text-shadow: 0 0 10px rgba(143,211,255,0.6);
+}
+
+/* INFO CARD – KAO ASOC RED */
+.nab-info {
+  padding: 22px 20px;
+  margin-bottom: 20px;
+  border-radius: 18px;
+
+  background: rgba(0,0,0,0.35);
+
+  box-shadow:
+    0 0 18px rgba(255,94,223,0.5),
+    inset 0 0 10px rgba(255,255,255,0.05);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nab-category {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.nab-letter {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+
+  background: linear-gradient(135deg, #ff5edf, #3fe0ff);
+  color: #000;
+  font-weight: 800;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* INPUT */
+.nab-input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: none;
+  outline: none;
+
+  background: rgba(10,15,30,0.9);
+  color: #fff;
+
+  box-shadow: inset 0 0 10px rgba(255,255,255,0.05);
+  margin-bottom: 12px;
+}
+
+/* BUTTONS – ISTA KAO ASOC */
+.nab-add {
+  width: 100%;
+  padding: 13px;
+  border-radius: 16px;
+  border: none;
+  cursor: pointer;
+
+  color: #fff;
+  font-weight: 600;
+  background: rgba(10,15,30,0.85);
+
+  box-shadow:
+    0 0 12px rgba(255,94,223,0.6),
+    inset 0 0 8px rgba(255,255,255,0.06);
+
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.nab-add:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    0 0 18px rgba(255,94,223,0.9),
+    inset 0 0 10px rgba(255,255,255,0.08);
+}
+
+/* FEEDBACK */
+.nab-feedback {
+  height: 18px;
+  margin: 10px 0 14px;
+  font-size: 14px;
+  text-align: center;
+  opacity: 0.85;
+}
+
+/* LIST – GLASS BOX */
+.nab-list {
+  max-height: 160px;
+  overflow-y: auto;
+  padding: 12px 14px;
+  border-radius: 14px;
+
+  background: rgba(0,0,0,0.3);
+  box-shadow: inset 0 0 10px rgba(255,255,255,0.04);
+}
+
+.nab-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nab-list li {
+  font-size: 14px;
+  padding: 4px 0;
+  opacity: 0.85;
+}
+
+
+.used-words-list {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.used-word {
+  padding: 6px 12px;
+  border-radius: 10px;
+  background: rgba(0,0,0,0.35);
+  font-size: 14px;
+  color: #eaf1ff;
+}
+

@@ -1,0 +1,242 @@
+[
+  {
+    "question": "Koja reka je najduža na svetu?",
+    "options": ["Nil", "Amazon", "Misisipi", "Kongo"],
+    "correct": 1
+  },
+  {
+    "question": "Ko je napisao delo 'Zločin i kazna'?",
+    "options": ["Dostojevski", "Tolstoj", "Čehov", "Gorki"],
+    "correct": 0
+  },
+  {
+    "question": "Najbrže kopneno životinjsko stvorenje je:",
+    "options": ["Gepard", "Antilopa", "Lav", "Tigar"],
+    "correct": 0
+  },
+  {
+    "question": "Koja planeta je najbliža Suncu?",
+    "options": ["Venera", "Merkur", "Mars", "Zemlja"],
+    "correct": 1
+  },
+  {
+    "question": "U kom gradu se nalazi Ajfelova kula?",
+    "options": ["London", "Madrid", "Pariz", "Berlin"],
+    "correct": 2
+  },
+  {
+    "question": "Koja država ima najveći broj stanovnika?",
+    "options": ["Kina", "Indija", "SAD", "Indonezija"],
+    "correct": 1
+  },
+  {
+    "question": "Ko je naslikao Mona Lizu?",
+    "options": ["Mikelanđelo", "Da Vinči", "Rafael", "Van Gog"],
+    "correct": 1
+  },
+  {
+    "question": "Ko je autor teorije relativiteta?",
+    "options": ["Njutn", "Tesla", "Ajnštajn", "Borl"],
+    "correct": 2
+  },
+  {
+    "question": "Koji je najveći okean na svetu?",
+    "options": ["Atlantski", "Arktički", "Tihi", "Indijski"],
+    "correct": 2
+  },
+  {
+    "question": "Glavni grad Japana je:",
+    "options": ["Tokio", "Osaka", "Seul", "Kioto"],
+    "correct": 0
+  },
+  {
+    "question": "Koja životinja je simbol mudrosti?",
+    "options": ["Sova", "Soko", "Medved", "Slon"],
+    "correct": 0
+  },
+  {
+    "question": "Prvi svetski rat počeo je:",
+    "options": ["1914", "1912", "1918", "1920"],
+    "correct": 0
+  },
+  {
+    "question": "Hemijska oznaka za zlato je:",
+    "options": ["Ag", "Au", "Fe", "Zn"],
+    "correct": 1
+  },
+  {
+    "question": "Koji je najveći kontinent?",
+    "options": ["Evropa", "Azija", "Afrika", "Severna Amerika"],
+    "correct": 1
+  },
+  {
+    "question": "Koliko minuta ima jedan sat?",
+    "options": ["50", "60", "70", "90"],
+    "correct": 1
+  },
+  {
+    "question": "Najveća pustinja na svetu je:",
+    "options": ["Sahara", "Gobi", "Arktik", "Kalahari"],
+    "correct": 2
+  },
+  {
+    "question": "Ko je napisao 'Hamleta'?",
+    "options": ["Šekspir", "Dante", "Gete", "Ovidije"],
+    "correct": 0
+  },
+  {
+    "question": "Koja zemlja je osmislila karate?",
+    "options": ["Japan", "Kina", "Tajland", "Koreja"],
+    "correct": 0
+  },
+  {
+    "question": "Najviši vrh na svetu je:",
+    "options": ["K2", "Kilimandžaro", "Mont Everest", "Denali"],
+    "correct": 2
+  },
+  {
+    "question": "Koji je najveći sisar na planeti?",
+    "options": ["Slon", "Plavi kit", "Nosorog", "Žirafa"],
+    "correct": 1
+  },
+  {
+    "question": "Koliko kostiju ima odrastao čovek?",
+    "options": ["206", "260", "196", "150"],
+    "correct": 0
+  },
+  {
+    "question": "Ko je prvi čovek koji je kročio na Mesec?",
+    "options": ["Baz Oldrin", "Gagarin", "Nil Armstrong", "Majkl Kolins"],
+    "correct": 2
+  },
+  {
+    "question": "U kom sportu se koristi reket?",
+    "options": ["Košarka", "Fudbal", "Tenis", "Rukomet"],
+    "correct": 2
+  },
+  {
+    "question": "Ko je osnovao Microsoft?",
+    "options": ["Stiv Džobs", "Bil Gejts", "Ilon Mask", "Džef Bezos"],
+    "correct": 1
+  },
+  {
+    "question": "Najveće more na svetu je:",
+    "options": ["Sargasko", "Jadransko", "Baltičko", "Barentsovo"],
+    "correct": 0
+  },
+  {
+    "question": "Koja životinja ne može da skoči?",
+    "options": ["Slon", "Kengur", "Medved", "Lav"],
+    "correct": 0
+  },
+  {
+    "question": "Koji je najveći grad u Brazilu?",
+    "options": ["Rio de Žaneiro", "Brasilia", "Salvador", "Sao Paulo"],
+    "correct": 3
+  },
+  {
+    "question": "Šta proučava astronomija?",
+    "options": ["Prirodu", "Zvezde i svemir", "Hemijske reakcije", "Ljudsko telo"],
+    "correct": 1
+  },
+  {
+    "question": "Gde se nalazi Taj Mahal?",
+    "options": ["Iran", "Indija", "Pakistan", "Bangladeš"],
+    "correct": 1
+  },
+  {
+    "question": "Ko je naslikao 'Zvezdanu noć'?",
+    "options": ["Mone", "Van Gog", "Manet", "Renoar"],
+    "correct": 1
+  },
+  {
+    "question": "Koja država ima najviše ostrva?",
+    "options": ["Japan", "Indonezija", "Švedska", "Filipini"],
+    "correct": 2
+  },
+  {
+    "question": "Kojim jezikom se govori u Brazilu?",
+    "options": ["Španski", "Engleski", "Portugalski", "Francuski"],
+    "correct": 2
+  },
+  {
+    "question": "Najveća životinja koja je ikada živela je:",
+    "options": ["Tiranosaurus", "Plavi kit", "Mamuti", "Megaterijum"],
+    "correct": 1
+  },
+  {
+    "question": "Koji je glavni grad Kanade?",
+    "options": ["Montreal", "Toronto", "Vankuver", "Otava"],
+    "correct": 3
+  },
+  {
+    "question": "Koliko dana ima prestupna godina?",
+    "options": ["365", "366", "364", "360"],
+    "correct": 1
+  },
+  {
+    "question": "Ko je bio prvi srpski kralj?",
+    "options": ["Dušan", "Miloš", "Stefan Prvovenčani", "Lazar"],
+    "correct": 2
+  },
+  {
+    "question": "'Rizik' je društvena igra koja se bavi:",
+    "options": ["Finansijama", "Ratnim osvajanjima", "Sportom", "Geografijom"],
+    "correct": 1
+  },
+  {
+    "question": "Koju valutu koristi Japan?",
+    "options": ["Juan", "Jen", "Won", "Dolar"],
+    "correct": 1
+  },
+  {
+    "question": "Šta simbolizuju olimpijski krugovi?",
+    "options": ["Kontinente", "Države", "Sportove", "Godine"],
+    "correct": 0
+  },
+  {
+    "question": "Koji gas najviše ima u atmosferi?",
+    "options": ["Kiseonik", "Azot", "Ugljen-dioksid", "Helijum"],
+    "correct": 1
+  },
+  {
+    "question": "Koja životinja ima najduži životni vek?",
+    "options": ["Sova", "Kit", "Kornjača", "Slon"],
+    "correct": 2
+  },
+  {
+    "question": "Koja zemlja je dom tango plesa?",
+    "options": ["Argentina", "Brazil", "Španija", "Kolumbija"],
+    "correct": 0
+  },
+  {
+    "question": "Koja država je najveća po površini?",
+    "options": ["SAD", "Kina", "Kanada", "Rusija"],
+    "correct": 3
+  },
+  {
+    "question": "Gde je nastao košarkaški sport?",
+    "options": ["Kanada", "SAD", "Španija", "Nemačka"],
+    "correct": 0
+  },
+  {
+    "question": "Šta označava skraćenica GPS?",
+    "options": ["Global Positioning System", "Geo Power Signal", "General Path System", "Global Protector Signal"],
+    "correct": 0
+  },
+  {
+    "question": "Najveća ptica koja može da leti je:",
+    "options": ["Orao", "Albatros", "Pelikan", "Orao ribar"],
+    "correct": 1
+  },
+  {
+    "question": "Koja država ima najviše vulkana?",
+    "options": ["Island", "Meksiko", "Japan", "Indonezija"],
+    "correct": 3
+  },
+  {
+    "question": "Koji metal je najteži?",
+    "options": ["Zlato", "Iridijum", "Platina", "Olovо"],
+    "correct": 1
+  }
+]
